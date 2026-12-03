@@ -6,6 +6,8 @@ uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -31,6 +33,7 @@ uses [semantic versioning](https://semver.org/).
 - One cycle every 15 minutes at most, kept across restarts; pauses on errors and `Retry-After`; a refused
   login or subscription key is never tried again by itself.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-ercot/releases/tag/v0.1.1
