@@ -6,6 +6,8 @@ uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for ERCOT (README, docs, third-party notices); no logo, the ERCOT terms of use forbid it
@@ -37,7 +39,8 @@ uses [semantic versioning](https://semver.org/).
 - One cycle every 15 minutes at most, kept across restarts; pauses on errors and `Retry-After`; a refused
   login or subscription key is never tried again by itself.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-ercot/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-ercot/releases/tag/v0.1.1
