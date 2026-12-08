@@ -105,3 +105,5 @@ jeton, ni ne les journalise.
 Les prix viennent des informations de marché publiques d'ERCOT, lues par son API publique avec votre
 propre compte et soumises aux [conditions d'utilisation](https://www.ercot.com/help/terms/data-portal) d'ERCOT. Rien
 n'est livré avec l'intégration.
+
+ERCOT et son logo sont des marques d'Electric Reliability Council of Texas, Inc. (ERCOT). Cette intégration est non officielle, sans lien avec ERCOT ni approuvée par ERCOT.

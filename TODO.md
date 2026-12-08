@@ -42,6 +42,7 @@
 - No `keywords` in the manifest. Status and button texts as { en, fr } objects.
 - ERCOT API Terms of Use read: own account, honest User-Agent, no bot registration; the 3-downloads-a-year
   rule is for the Data Access Portal report files, not the API queries.
+- 2026-12-08 — Logo: forbidden; https://www.ercot.com/help/terms point 9: the ERCOT logo may not be used without prior written permission of ERCOT. Trademark notice added. Holder read in the footer of https://www.ercot.com: Electric Reliability Council of Texas, Inc.
 
 ## Not verified
 

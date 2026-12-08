@@ -15,3 +15,5 @@ copied or ported from them.
 ## @gladysassistant/integration-sdk
 
 Apache-2.0, the Gladys Assistant SDK (npm dependency).
+
+ERCOT and its logo are trademarks of Electric Reliability Council of Texas, Inc. (ERCOT). This integration is unofficial and is not affiliated with, endorsed or sponsored by ERCOT.

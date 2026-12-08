@@ -98,3 +98,5 @@ memory only and never writes the password, the key or the token, nor logs them.
 The prices come from ERCOT's public market information, read through its Public API with your own
 account and subject to the ERCOT [Terms of Use](https://www.ercot.com/help/terms/data-portal). Nothing is shipped
 with the integration.
+
+ERCOT and its logo are trademarks of Electric Reliability Council of Texas, Inc. (ERCOT). This integration is unofficial and is not affiliated with, endorsed or sponsored by ERCOT.

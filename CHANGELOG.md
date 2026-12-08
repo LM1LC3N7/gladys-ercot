@@ -6,6 +6,10 @@ uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for ERCOT (README, docs, third-party notices); no logo, the ERCOT terms of use forbid it
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

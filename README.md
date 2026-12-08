@@ -27,3 +27,5 @@ memcap node scripts/mutants.mjs   # mutation run of the guards (one mutant at a 
 ```
 
 Licence: Apache-2.0 (see `LICENSE` and `THIRD_PARTY_NOTICES.md`).
+
+ERCOT and its logo are trademarks of Electric Reliability Council of Texas, Inc. (ERCOT). This integration is unofficial and is not affiliated with, endorsed or sponsored by ERCOT.
